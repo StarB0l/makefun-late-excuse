@@ -1,6 +1,8 @@
+"""Funniest late excuse, in one sentence: the shadow got stuck."""
+
 import os
 
-LINE = "I was on time, but my shadow got stuck in traffic, and I could not leave without it."
+LINE = "I was on time, but my shadow got stuck in traffic, and I couldn't leave without it."
 
 
 def main():
